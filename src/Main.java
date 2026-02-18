@@ -11,10 +11,8 @@ public class Main {
         lista.add("Hugo");
         lista.add("Daniel");
         lista.add("Julian");
-        //Recorremos por primera vez la lista
-        for (String s : lista) {
-            System.out.println(s);
-        }
+
+        /*
         //Eliminamos el nombre de Julian
         lista.remove("Julian");
 //Y recorremos de nuevo la lista pero teniendo a Julian borrado
@@ -23,5 +21,9 @@ public class Main {
         for (String s2 : lista) {
             System.out.println(s2);
         }
+        */
+         //Llamamos a los dos metodos que hemos hecho
+        String nombreArchivo= EscrituraDeArchivo.escribirNombres(lista);
+        LecturaDeArchivo.leerNombres(nombreArchivo);
         }
     }
